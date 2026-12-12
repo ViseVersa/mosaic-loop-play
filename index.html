@@ -3,44 +3,48 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
-    <meta name="theme-color" content="#1b1d3a" />
+    <meta name="theme-color" content="#f6eedb" />
     <title>Mosaic Loop</title>
-    <script type="module" crossorigin src="./assets/index-D4gdOy2R.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CN-AJTm1.css">
+    <script type="module" crossorigin src="./assets/index-CsiNKAg_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DmxlfwGS.css">
   </head>
   <body>
     <div id="app">
       <section id="home" class="screen">
         <div class="top-row">
-          <button class="chip" data-act="settings" aria-label="Settings">⚙️</button>
-          <button class="chip coins" data-act="shop">🪙 <span class="coin-n">0</span> <b>+</b></button>
+          <button class="chip" data-act="settings" aria-label="Settings"><i data-ico="settings"></i></button>
+          <button class="chip coins" data-act="shop" aria-label="Coins, open shop"><i data-ico="coin"></i><span class="coin-n">0</span><b>+</b></button>
         </div>
-        <h1 class="logo"><span>MOSAIC</span><span>LOOP</span></h1>
+        <div class="logo" role="img" aria-label="Mosaic Loop">
+          <i class="chipA"></i><i class="chipB"></i><i class="chipC"></i><i class="chipD"></i>
+          <span class="l1">MOSAIC</span>
+          <span class="l2">LOOP</span>
+        </div>
         <div class="next-card">
           <canvas id="next-art"></canvas>
           <small id="next-name"></small>
         </div>
-        <button class="btn big" data-act="play">PLAY<small id="play-level">Level 1</small></button>
+        <button class="btn big" data-act="play"><span>PLAY</span><small id="play-level">Level 1</small></button>
         <nav class="home-nav">
-          <button class="tile" data-act="album"><i>🖼️</i>Album</button>
-          <button class="tile" data-act="daily"><i>🎁</i>Daily<u id="daily-dot"></u></button>
-          <button class="tile" data-act="shop"><i>🛒</i>Shop</button>
+          <button class="tile" data-act="album"><i data-ico="album"></i>Album</button>
+          <button class="tile" data-act="daily"><i data-ico="gift"></i>Daily<u id="daily-dot"></u></button>
+          <button class="tile" data-act="shop"><i data-ico="cart"></i>Shop</button>
         </nav>
       </section>
 
       <section id="play" class="screen hidden">
         <header class="top-row">
-          <button class="chip" data-act="home" aria-label="Back to menu">‹</button>
+          <button class="chip" data-act="home" aria-label="Back to menu"><i data-ico="back"></i></button>
           <div id="lvl">Level 1</div>
-          <button class="chip coins" data-act="shop">🪙 <span class="coin-n">0</span></button>
+          <button class="chip coins" data-act="shop" aria-label="Coins, open shop"><i data-ico="coin"></i><span class="coin-n">0</span></button>
         </header>
         <div id="hint"></div>
         <canvas id="cv"></canvas>
         <footer id="boosters">
-          <button class="boost" data-boost="slot"><i>➕</i><span>Slot</span><b></b></button>
-          <button class="boost" data-boost="pick"><i>🎯</i><span>Pick</span><b></b></button>
-          <button class="boost" data-boost="blitz"><i>⚡</i><span>Blitz</span><b></b></button>
-          <button class="boost plain" data-act="restart"><i>↻</i><span>Retry</span></button>
+          <button class="boost" data-boost="slot"><i data-ico="plus"></i><span>Slot</span><b></b></button>
+          <button class="boost" data-boost="pick"><i data-ico="target"></i><span>Pick</span><b></b></button>
+          <button class="boost" data-boost="blitz"><i data-ico="bolt"></i><span>Blitz</span><b></b></button>
+          <button class="boost plain" data-act="restart"><i data-ico="retry"></i><span>Retry</span></button>
         </footer>
       </section>
 
